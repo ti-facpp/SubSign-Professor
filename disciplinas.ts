@@ -21,6 +21,7 @@ export const DISCIPLINAS: Disciplina[] = [
   { email: 'estagio.integrada1@facpp.edu.br', nome: 'Estágio Integrada I' },
   { email: 'estagio.integrada2@facpp.edu.br', nome: 'Estágio Integrada II' },
   { email: 'estagio.pne@facpp.edu.br', nome: 'Estágio PNE' },
+  { email: 'protese.implante@facpp.edu.br', nome: 'Prótese e Implante' },
 ];
 
 // Destinatário fixo de todo documento assinado.
